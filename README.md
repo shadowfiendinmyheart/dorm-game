@@ -4,7 +4,7 @@
 
 ## Где работать
 
-Задачи — [Issues](https://github.com/shadowfiendinmyheart/dorm-game/issues). Доска — [Projects](https://github.com/shadowfiendinmyheart/dorm-game/projects). Инструкции для AI-агентов — [AGENTS.md](AGENTS.md).
+Задачи — [Issues](https://github.com/shadowfiendinmyheart/dorm-game/issues). Доска — [Projects](https://github.com/shadowfiendinmyheart/dorm-game/projects). Инструкции для AI-агентов — [AGENTS.md](AGENTS.md). О проекте — [ABOUT.md](ABOUT.md). Роли и рабочий цикл AI — [AI_WORKFLOW.md](docs/AI_WORKFLOW.md).
 
 Репозиторий и доска приватные; участникам нужен отдельный доступ.
 
